@@ -54,7 +54,7 @@ export function WalletView({ wallet, onAddTransaction, onEditTransaction, onDele
   const hasFilters = search || filterType !== 'all' || filterCategory
 
   return (
-    <div className="flex flex-1 flex-col">
+    <div className="flex min-h-0 flex-1 flex-col">
       <div className="space-y-3 p-4 pb-0">
         <AddTransaction onAdd={onAddTransaction} />
 
